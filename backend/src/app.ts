@@ -1,24 +1,21 @@
 import express from "express";
+import cors from "cors";
+
 import clienteRoutes from "./routes/clienteRoutes";
 import costureiraRoutes from "./routes/CostureiraRoutes";
+import ordemProducaoRoutes from "./routes/ordemProducaoRoutes";
 
 const app = express();
 
+app.use(cors());
 app.use(express.json());
 
-
-// Rota de teste
 app.get("/", (req, res) => {
     res.send("API funcionando corretamente!");
 });
 
-
-// Rotas de clientes
 app.use("/clientes", clienteRoutes);
-
-
-// Rotas de costureiras
 app.use("/costureiras", costureiraRoutes);
-
+app.use("/ordens-producao", ordemProducaoRoutes);
 
 export default app;
