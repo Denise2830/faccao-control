@@ -6,6 +6,7 @@ import Sidebar from "./components/Sidebar";
 
 import Dashboard from "./pages/Dashboard";
 import Clientes from "./pages/Clientes";
+import Costureiras from "./pages/Costureiras";
 import OrdensProducao from "./pages/OrdensProducao";
 
 function App() {
@@ -23,7 +24,12 @@ function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/clientes" element={<Clientes />} />
+
             <Route
+            path="/costureiras"
+            element={<Costureiras />}
+            
+/>            <Route
               path="/ordens-producao"
               element={<OrdensProducao />}
             />
