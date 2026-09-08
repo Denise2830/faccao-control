@@ -45,6 +45,7 @@ export class OrdemProducaoRepository {
         const resultado = await pool.query(
             `SELECT
                 ordens_producao.id,
+                ordens_producao.cliente_id,
                 clientes.nome AS cliente,
                 ordens_producao.descricao_peca,
                 ordens_producao.quantidade_recebida,
@@ -69,6 +70,7 @@ export class OrdemProducaoRepository {
             `SELECT
                 ordens_producao.id,
                 clientes.nome AS cliente,
+                ordens_producao.cliente_id,
                 ordens_producao.descricao_peca,
                 ordens_producao.quantidade_recebida,
                 ordens_producao.quantidade_entregue,
