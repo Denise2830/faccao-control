@@ -40,7 +40,7 @@ export class OrdemProducaoRepository {
     }
 
 
-    async listar(): Promise<any[]> {
+    async listar(): Promise<OrdemProducao[]> {
 
         const resultado = await pool.query(
             `SELECT
@@ -63,7 +63,7 @@ export class OrdemProducaoRepository {
     }
 
 
-    async buscarPorId(id: number): Promise<any | null> {
+    async buscarPorId(id:number): Promise<OrdemProducao | null> {
 
         const resultado = await pool.query(
             `SELECT

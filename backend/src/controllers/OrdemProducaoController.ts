@@ -5,7 +5,6 @@ export class OrdemProducaoController {
 
     private ordemService = new OrdemProducaoService();
 
-
     async criar(req: Request, res: Response): Promise<void> {
         try {
             const ordem = await this.ordemService.criar(req.body);
@@ -21,7 +20,6 @@ export class OrdemProducaoController {
         }
     }
 
-
     async listar(req: Request, res: Response): Promise<void> {
         try {
             const ordens = await this.ordemService.listar();
@@ -36,7 +34,6 @@ export class OrdemProducaoController {
             });
         }
     }
-
 
     async buscarPorId(req: Request, res: Response): Promise<void> {
         try {
@@ -62,7 +59,6 @@ export class OrdemProducaoController {
         }
     }
 
-
     async atualizar(req: Request, res: Response): Promise<void> {
         try {
             const id = Number(req.params.id);
@@ -86,7 +82,6 @@ export class OrdemProducaoController {
             });
         }
     }
-
 
     async deletar(req: Request, res: Response): Promise<void> {
         try {
