@@ -8,6 +8,7 @@ import Dashboard from "./pages/Dashboard";
 import Clientes from "./pages/Clientes";
 import Costureiras from "./pages/Costureiras";
 import OrdensProducao from "./pages/OrdensProducao";
+import Pagamentos from "./pages/Pagamentos";
 
 function App() {
   return (
@@ -23,15 +24,22 @@ function App() {
         <main className="main">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+
             <Route path="/clientes" element={<Clientes />} />
 
             <Route
-            path="/costureiras"
-            element={<Costureiras />}
-            
-/>            <Route
+              path="/costureiras"
+              element={<Costureiras />}
+            />
+
+            <Route
               path="/ordens-producao"
               element={<OrdensProducao />}
+            />
+
+            <Route
+              path="/pagamentos"
+              element={<Pagamentos />}
             />
           </Routes>
         </main>
